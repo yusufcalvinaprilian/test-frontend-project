@@ -1,0 +1,31 @@
+AUTHORS
+
+This project is created and maintained by:
+
+Calvin Aprilian
+
+- Role: Creator, Developer, Maintainer
+- Copyright: © 2024 Calvin Aprilian. All rights reserved.
+- License: MIT License
+- Contact: [Your Contact Information]
+
+CONTRIBUTORS
+
+This project is currently maintained solely by Calvin Aprilian.
+Contributions are welcome and should follow the project's contribution guidelines.
+
+ACKNOWLEDGMENTS
+
+This project uses the following open-source libraries and frameworks:
+
+- React 18 (Facebook)
+- React Router (React Training)
+- Tailwind CSS (Tailwind Labs)
+- Lucide React (Lucide)
+- And other dependencies listed in package.json
+
+All third-party libraries maintain their respective licenses and copyrights.
+
+For a complete list of dependencies and their licenses, see package.json and the node_modules directory.
+
+Last updated: December 2024

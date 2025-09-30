@@ -1,9 +1,17 @@
 import React from "react";
 import { clsx } from "clsx";
 
-const Card = ({ children, className = "", ...props }) => {
+const Card = ({ children, className = "", variant = "default", ...props }) => {
+	const variantClasses = {
+		default: "bg-white/80 backdrop-blur-sm border border-primary-200/30 shadow-soft",
+		primary: "bg-soft-primary border-soft-primary shadow-soft",
+		secondary: "bg-soft-secondary border-soft-secondary shadow-soft-secondary",
+		accent: "bg-soft-accent border-soft-accent shadow-soft-accent",
+		warm: "bg-soft-warm border-soft-warm shadow-soft",
+	};
+
 	return (
-		<div className={clsx("card", className)} {...props}>
+		<div className={clsx("card", variantClasses[variant], className)} {...props}>
 			{children}
 		</div>
 	);
@@ -32,4 +40,3 @@ Card.Content = CardContent;
 Card.Footer = CardFooter;
 
 export default Card;
-

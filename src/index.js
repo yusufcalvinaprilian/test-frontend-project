@@ -1,3 +1,8 @@
+/**
+ * Email Admin Dashboard - Entry Point
+ * © 2024 Calvin Aprilian. All rights reserved.
+ */
+
 import React from "react";
 import ReactDOM from "react-dom/client";
 import "./index.css";
@@ -9,4 +14,3 @@ root.render(
 		<App />
 	</React.StrictMode>
 );
-

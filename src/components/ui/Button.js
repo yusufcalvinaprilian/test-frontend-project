@@ -6,11 +6,13 @@ const Button = ({ children, variant = "primary", size = "md", className = "", di
 		"btn inline-flex items-center justify-center font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none";
 
 	const variants = {
-		primary: "bg-primary-600 text-white hover:bg-primary-700",
-		secondary: "bg-gray-100 text-gray-900 hover:bg-gray-200",
-		outline: "border border-gray-300 bg-white text-gray-700 hover:bg-gray-50",
-		danger: "bg-red-600 text-white hover:bg-red-700",
-		ghost: "text-gray-700 hover:bg-gray-100",
+		primary: "bg-gradient-to-r from-primary-500 to-primary-600 text-white hover:from-primary-600 hover:to-primary-700 shadow-soft",
+		secondary: "bg-gradient-to-r from-secondary-50 to-secondary-100 text-secondary-700 hover:from-secondary-100 hover:to-secondary-200 border border-secondary-200/60 shadow-soft-secondary",
+		outline: "border border-primary-200/60 bg-white/80 backdrop-blur-sm text-primary-700 hover:bg-primary-50/50 shadow-soft",
+		danger: "bg-gradient-to-r from-red-500 to-red-600 text-white hover:from-red-600 hover:to-red-700 shadow-soft",
+		ghost: "text-gray-700 hover:bg-gray-100/80 backdrop-blur-sm",
+		accent: "bg-gradient-to-r from-accent-500 to-accent-600 text-white hover:from-accent-600 hover:to-accent-700 shadow-soft-accent",
+		warm: "bg-gradient-to-r from-warm-500 to-warm-600 text-white hover:from-warm-600 hover:to-warm-700 shadow-soft",
 	};
 
 	const sizes = {

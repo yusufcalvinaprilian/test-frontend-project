@@ -1,7 +1,27 @@
 {
 	"name": "email-admin-dashboard",
 	"version": "1.0.0",
-	"description": "React Admin Dashboard for Email Resource Management",
+	"description": "Modern React Admin Dashboard for Comprehensive Email Resource Management with Real-time Monitoring, User Management, Security Controls, and Responsive Design",
+	"author": "Calvin Aprilian",
+	"license": "MIT",
+	"copyright": "© 2025 Calvin Aprilian. All rights reserved.",
+	"keywords": [
+		"react",
+		"admin",
+		"dashboard",
+		"email",
+		"management",
+		"tailwind",
+		"responsive",
+		"modern",
+		"ui",
+		"ux"
+	],
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/yusufcalvinaprilian/email-admin-dashboard.git"
+	},
+	"homepage": ".",
 	"private": true,
 	"dependencies": {
 		"@testing-library/jest-dom": "^5.16.4",
@@ -45,4 +65,3 @@
 		"postcss": "^8.4.14"
 	}
 }
-

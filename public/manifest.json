@@ -1,6 +1,8 @@
 {
 	"short_name": "Email Admin",
 	"name": "Email Admin Dashboard",
+	"author": "Calvin Aprilian",
+	"copyright": "© 2024 Calvin Aprilian. All rights reserved.",
 	"icons": [
 		{
 			"src": "favicon.ico",
@@ -13,4 +15,3 @@
 	"theme_color": "#3b82f6",
 	"background_color": "#ffffff"
 }
-
