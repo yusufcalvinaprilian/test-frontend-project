@@ -387,8 +387,8 @@ This project is created and maintained by **Calvin Aprilian**. All rights to the
 
 ### **Contact Information**
 
-- **Author**: Calvin Aprilian
-- **Email**: calvin.aprilian@example.com
+- **Author**: Yusuf Calvin Aprilian
+- **Email**: yusufcalvinaprilian@gmail.com
 - **GitHub**: [@yusufcalvinaprilian](https://github.com/yusufcalvinaprilian)
 
 ### **Acknowledgments**
@@ -415,11 +415,10 @@ This project is optimized for deployment on Vercel. See [DEPLOYMENT.md](DEPLOYME
 
 ### **Live Demo**
 
-- **Production URL**: `https://your-project-name.vercel.app`
-- **GitHub Repository**: `https://github.com/your-username/email-admin-dashboard`
+- **Production URL**: `test-frontend-project-lyart.vercel.app`
+- **GitHub Repository**: `https://github.com/yusufcalvinaprilian/test-frontend-project`
 
 ---
 
-**🎉 Thank you for using Email Admin Dashboard!**
 
 Built with 🚀 by Calvin Aprilian
